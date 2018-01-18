@@ -24,12 +24,15 @@ and use it From All the Scripting Languages you like.
 
 ![Getkeypress from windows register key](https://i.imgur.com/Rb3DMel.gif)
 
+
+
 ### OSD - GetKeyMultiPressValue.AHK
 And if you run this Together with KeypressValueToREG you can do this:
  
 Show key press on screen
 
 ![OSD Getkeypress Show On Screen](https://i.imgur.com/QhLHDe0.gif)
+
 
 
 i did Make the Script With New Features:
@@ -44,16 +47,25 @@ This is One Of the Best thinks that you can do to improve your Keyboard Movement
 * Why Not double click for all your Keyboard Shortcuts, You do not Have to move Your fingers to somewhere else on the keyboard. (Push it again and it will do a action related of that function)
 
 OneClick    - Ctrl + c for [copy the text]
+
 DoubleClick - Ctrl + c for [copy the text] + [Do a google search with query parameters (100results + us)]
+
 MultiClick  - ?
- 
+
+
 OneClick    - Ctrl + d = [Select the line]
+
 doubleClick - Ctrl + d for [Select the line] + [Do a google search with query parameters (100results + us)]
+
 MultiClick  - ?
+
  
 OneClick    - Ctrl + a for [select all text]
+
 DoubleClick - Ctrl + a for [select all text] + [Do a google Translation to Dutch]
+
 MultiClick  - ?
+
  
 OneClick    - Alt + c for [copy the text] + [Do a google Translation to Dutch]
 OneClick    - Alt + v for [copy the text] + [Do a WikiPedia Search]
