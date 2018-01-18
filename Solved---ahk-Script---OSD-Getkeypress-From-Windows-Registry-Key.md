@@ -46,21 +46,26 @@ This is One Of the Best thinks that you can do to improve your Keyboard Movement
 * And AnyBody can do a double click with the Windows tablet device or keypad device.
 * Why Not double click for all your Keyboard Shortcuts, You do not Have to move Your fingers to somewhere else on the keyboard. (Push it again and it will do a action related of that function)
 
+-
+
 * OneClick    - Ctrl + c for [copy the text]
 * DoubleClick - Ctrl + c for [copy the text] + [Do a google search with query parameters (100results + us)]
 * MultiClick  - ?
 
+-
 
 * OneClick    - Ctrl + d = [Select the line]
 * doubleClick - Ctrl + d for [Select the line] + [Do a google search with query parameters (100results + us)]
 * MultiClick  - ?
 
+-
  
 * OneClick    - Ctrl + a for [select all text]
 * DoubleClick - Ctrl + a for [select all text] + [Do a google Translation to Dutch]
 * MultiClick  - ?
 
- 
+-
+
 * OneClick    - Alt + c for [copy the text] + [Do a google Translation to Dutch]
 * OneClick    - Alt + v for [copy the text] + [Do a WikiPedia Search]
  
