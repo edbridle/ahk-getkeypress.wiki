@@ -52,19 +52,19 @@ This is One Of the Best thinks that you can do to improve your Keyboard Movement
 * DoubleClick - Ctrl + c for [copy the text] + [Do a google search with query parameters (100results + us)]
 * MultiClick  - ?
 
--
+.
 
 * OneClick    - Ctrl + d = [Select the line]
 * doubleClick - Ctrl + d for [Select the line] + [Do a google search with query parameters (100results + us)]
 * MultiClick  - ?
 
--
+.
  
 * OneClick    - Ctrl + a for [select all text]
 * DoubleClick - Ctrl + a for [select all text] + [Do a google Translation to Dutch]
 * MultiClick  - ?
 
--
+.
 
 * OneClick    - Alt + c for [copy the text] + [Do a google Translation to Dutch]
 * OneClick    - Alt + v for [copy the text] + [Do a WikiPedia Search]
