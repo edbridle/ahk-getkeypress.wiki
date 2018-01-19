@@ -12,7 +12,7 @@ Hi, i am a Software Engineer that Write Code's in Different Scripting Languages.
 * Web Design HTML
 * Msdos
 
-I did want to make (For all these Scripting Languages) an Universal Code  - with Autohotkey Script (OSD Getkeypress), that can Show Visual All the Mouse and Keyboard Shortcuts Movements On the Screen, and then get the keypress Value from a single Windows Registry Key, so that i can use it **With only One Codeline**  to make Scripts in all my Favorite Scripting Languages. i did Find a Cool Free Open-Source Autohotkey Script and i did Change it, and now i have Solved it and see it works.
+I did want to make (For all these Scripting Languages) an Universal Code (OSD Getkeypress) - with these two Autohotkey Scripts, you can Show Visual All the Mouse and Keyboard Shortcuts Movements On the Screen, and then get the keypress Value from a single Windows Registry Key, now i can use that key in all my Favorite Scripting Languages and make scripts **With only One Codeline**, i did Find a Cool Free Open-Source Autohotkey Script and i did Change it, and now i have Solved it and see it works.
 
 You can find the Scripts From Here [ahk getkeypress examples](https://github.com/edbridle/ahk-getkeypress)
  
